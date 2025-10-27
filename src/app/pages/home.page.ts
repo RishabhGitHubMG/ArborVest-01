@@ -2,8 +2,8 @@ import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
-  standalone: true,
   selector: 'app-home',
+  standalone: true,
   imports: [RouterLink],
   template: `
 <section class="lg:flex lg:items-center lg:justify-between gap-10">
